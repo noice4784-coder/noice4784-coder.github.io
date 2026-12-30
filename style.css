@@ -1,12 +1,13 @@
 :root {
   --background: #000000;
   --text: #f5eeee;
-  --accent: #e32623e;
+  --accent: #e3262e;
 }
 
 body {
   margin:0;
-  background var(--background);
+  background: var(--background);
+  color: var(--text);
   font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -21,6 +22,12 @@ header img {
   object-fit: cover;
 }
 
+.intro {
+  position: absolute;
+  left: 6vw;
+  bottom: 8vh;
+}
+
 h1 {
   margin: 0;
   font-size: clamp(40px, 8vw, 88px);
@@ -30,6 +37,6 @@ h1 {
 .intro p {
   margin: 16px 0 0;
   padding-top: 16px;
-  border-top: 16px;
+  border-top: 3px solid var(--accent);
   font-size: 20px;
 }
